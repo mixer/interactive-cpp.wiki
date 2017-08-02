@@ -1,7 +1,4 @@
-1. Go to [Interactive Studio](https://mixer.com/i/studio)
-2. Create a new project. In the new project dialog, name it "Test" and click Save.
-
-Running the sample:
+### Running the Sample:
 1. Go to the root of this repro under \Samples\Xbox and open Interactivity.sln. The sample supports Visual Studio 2015 and 2017.
 2. Right click on the project called Interactivity.
 3. In the project properties, under Configuration Properties > Xbox One, ensure your console IP address is specified in the Remote IP Address field.
@@ -14,6 +11,7 @@ Creating a health button:
 2. Create a new button. Name the button "giveHealth" and set the Text property to "Give Health".
 3. Click save.
 
+### Creating a new project in Interactive Studio
 * Open the **Mixer** menu and select **Interactive Studio**.
 * Create a new project and name it "HelloWorld". Then click **Save**.
 
