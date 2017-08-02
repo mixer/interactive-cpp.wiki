@@ -1,4 +1,4 @@
-### Running the Sample:
+### Running the Sample
 1. Go to the root of this repro under \Samples\Xbox and open Interactivity.sln. The sample supports Visual Studio 2015 and 2017.
 2. Right click on the project called Interactivity.
 3. In the project properties, under Configuration Properties > Xbox One, ensure your console IP address is specified in the Remote IP Address field.
