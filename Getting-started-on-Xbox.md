@@ -14,8 +14,6 @@ Creating a health button:
 2. Create a new button. Name the button "giveHealth" and set the Text property to "Give Health".
 3. Click save.
 
-![](https://github.com/mixer/interactive-unity-plugin/raw/master/documentation/media/images/getting-started-locate-prefab.png)
-
 * Open the **Mixer** menu and select **Interactive Studio**.
 * Create a new project and name it "HelloWorld". Then click **Save**.
 
