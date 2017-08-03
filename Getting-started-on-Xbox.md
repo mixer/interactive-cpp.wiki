@@ -190,7 +190,37 @@ The sample sets the progress to 50% with the following code:
 Scenes allow you to change what controls you are showing to your viewers.
 
 1. Go to back to *Interactive Studio*, and the *Build* tab.
+2. Create a new scene, call it Scene1.
+3. Add a button to the scene. Name it Scene1Button and place it on the canvas. This will help us visually see that a scene change has happened.
+4. Click save.
+5. Quit and re-launch the sample.
+6. Click the Go Interactive button.
+7. In the browser, navigate to your channel https://mixer.com/<your channel name>.
+8. Click the Change Scenes button. Note: You can't press right, you have to keep pressing down to get to it.
+9. Observe the interactive controls change.
 
 ### Groups
 
 Mixer allows you to display different controls to different viewers. This is accomplished by putting player in groups and then switching their scenes.
+
+To see an example of how to add a participant to a group, look at the void AddParticipantToGroup function in InteractivitySample.cpp.
+
+The first step is to create a new group. By default, participants in the group will be shown the default screen. An example of group creation is can be found in the InitializeGroupsAndScenes method:
+
+The line that creates the new group is:
+
+```
+     std::shared_ptr<interactive_group> group1 = std::make_shared<interactive_group>(s_group1, scene1);
+```
+
+In this case, we create a new group and set it's scene to scene1. This means, viewers in that group will see scene1. When you make a new group, the SDK sends a request to the Mixer service to create the group.
+
+```
+void Sample::AddParticipantToGroup()
+```
+
+Below is the line in the function that puts a viewer in a group:
+
+```
+    participant->set_group(smallestGroup);
+```
