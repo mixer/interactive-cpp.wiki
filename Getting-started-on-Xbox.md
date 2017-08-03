@@ -18,21 +18,24 @@
 ## Link your game to the Mixer service
 
 1. Go to the **Code** tab at the top of the **Interactive Studio Editor**.
-
-![](https://github.com/mixer/interactive-unity-plugin/raw/master/documentation/media/images/getting-started-click-code-tag.png)
-
 2. Copy the **Project Version ID** to your clipboard.
+
+![](https://github.com/mixer/interactive-unity-plugin/blob/master/documentation/media/images/getting-started-get-project-version.PNG)
+
 3. Go back to the **Code** tab at the top of the **Interactive Studio Editor** and click on the go to **Developer Lab** link.
 
 ![](https://github.com/mixer/interactive-unity-plugin/raw/master/documentation/media/images/getting-started-get-client-id-value.png)
 
 4. In Developer Lab, click on the **Manage OAuth** button to go to the OAuth Clients page.
+
+![](https://github.com/mixer/interactive-unity-plugin/raw/master/documentation/media/images/unreal-studio-new-oauth.PNG)
+
 5. On the OAuth Clients page, create a new OAuth client with the following information:
     * Name: MyOAuthClient
     * Website: http://mixer.com
     * Hosts: *.mixer.com
 
-![](https://github.com/mixer/interactive-unity-plugin/raw/master/documentation/media/images/unreal-studio-new-oauth.PNG)
+![](https://github.com/mixer/interactive-unity-plugin/raw/master/documentation/media/images/unreal-studio-new-oauth-2.PNG)
 
 6. Copy the **OAuth Client ID** of the newly created client.
 7. Go back to the Unity editor and open the Mixer Editor. Paste the **OAuth Client ID** into the **OAuth Client ID** field.
@@ -41,6 +44,11 @@
 10. Go back to the sample project and in the Interactivity project, open the file InteractivitySample.cpp.
 11. On line 36, change s_interactiveVersion to your **Project Version ID** from step #2. The Project Version is what
 links the SDK to your Interactive Studio project.
+
+```
+    // TODO: Replace the Project Version ID with your Project Version ID from Interactive Studio
+    const string_t s_interactiveVersion     = L"12345";
+```
 
 ### Running the Sample
 1. In Visual Studio, right click on the project called Interactivity.
@@ -54,7 +62,7 @@ links the SDK to your Interactive Studio project.
 3. Press the Give Health button and watch the health counter increment.
 
 To connect to Mixer, you need to:
-1. Set the method of authentication. For platforms that support Xbox Live, this is done with the following code:
+1. Set the method of authentication. For platforms that support Xbox Live, like Xbox One, this is done with the following code:
 
 ```
         m_interactivityManager->set_local_user(user);
