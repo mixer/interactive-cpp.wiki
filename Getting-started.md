@@ -1,5 +1,5 @@
 ### Getting started on Xbox  
-Learn how to get started on Xbox.
+Learn how to get started on Xbox.    
 [Getting started on Xbox](https://github.com/mixer/interactive-cpp/wiki/Getting-started-on-Xbox)
 
 ### UWP
