@@ -4,4 +4,8 @@ Imagine allowing your audience to easily control a secondary character within yo
 
 **Getting started**   
 A tutorial to teach you the basics of getting your game integrated with Mixer.   
-[Getting started](https://github.com/mixer/interactive-cpp/wiki/Getting-started)
+[Getting started on Xbox](https://github.com/mixer/interactive-cpp/wiki/Getting-started-on-Xbox)
+
+**Tips and Tricks**   
+A list of useful things to know when working with the Mixer C++ SDK.   
+[Getting started on Xbox](https://github.com/mixer/interactive-cpp/wiki/Tip-and-Tricks)
