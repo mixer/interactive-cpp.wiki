@@ -8,4 +8,4 @@ A tutorial to teach you the basics of getting your Xbox One game integrated with
 
 **Tips and Tricks**   
 A list of useful things to know when working with the Mixer C++ SDK.   
-[Getting started on Xbox](https://github.com/mixer/interactive-cpp/wiki/Tip-and-Tricks)
+[Tips and Tricks](https://github.com/mixer/interactive-cpp/wiki/Tip-and-Tricks)
