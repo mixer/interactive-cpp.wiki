@@ -38,11 +38,9 @@
 ![](https://github.com/mixer/interactive-unity-plugin/raw/master/documentation/media/images/unreal-studio-new-oauth-2.PNG)
 
 6. Copy the **OAuth Client ID** of the newly created client.
-7. Go back to the Unity editor and open the Mixer Editor. Paste the **OAuth Client ID** into the **OAuth Client ID** field.
-8. Click on the **Save project information** button to save the settings.
-9. Go to the root of this repro under \Samples\Xbox and open Interactivity.sln. The sample supports Visual Studio 2015 and 2017.
-10. Go back to the sample project and in the Interactivity project, open the file InteractivitySample.cpp.
-11. On line 36, change s_interactiveVersion to your **Project Version ID** from step #2. The Project Version is what
+7. Go to the root of this repro under \Samples\Xbox and open Interactivity.sln. The sample supports Visual Studio 2015 and 2017.
+8. Go back to the sample project and in the Interactivity project, open the file InteractivitySample.cpp.
+9. On line 36, change s_interactiveVersion to your **Project Version ID** from step #2. The Project Version is what
 links the SDK to your Interactive Studio project.
 
 ```
