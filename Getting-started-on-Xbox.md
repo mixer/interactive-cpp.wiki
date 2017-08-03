@@ -31,6 +31,9 @@
     * Name: MyOAuthClient
     * Website: http://mixer.com
     * Hosts: *.mixer.com
+
+![](https://github.com/mixer/interactive-unity-plugin/raw/master/documentation/media/images/unreal-studio-new-oauth.PNG)
+
 6. Copy the **OAuth Client ID** of the newly created client.
 7. Go back to the Unity editor and open the Mixer Editor. Paste the **OAuth Client ID** into the **OAuth Client ID** field.
 8. Click on the **Save project information** button to save the settings.
