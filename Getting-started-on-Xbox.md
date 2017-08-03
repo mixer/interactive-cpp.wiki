@@ -224,3 +224,24 @@ Below is the line in the function that puts a viewer in a group:
 ```
     participant->set_group(smallestGroup);
 ```
+
+### Sparks
+
+You can assign a spark cost to buttons. Sparks are a site-wide currency that viewers earn by interacting with broadcasters and broadcasting.
+
+1. Go to Interactive Studio.
+2. Select the default scene.
+3. Show the properties for the GiveHealth button.
+4. Set the Spark Cost to 1.
+5. Click save.
+6. Run the sample and click the Go Interactive button.
+7. Navigate to your channel in the browser and press the Give Health button.
+8. You will see your Spark count go down by 1.
+
+To see an example of the code that handles the Spark transaction, go to the HandleButtonEvents method in InteractivitySample.cpp.
+
+To deduct Sparks from the viewer, you call the capture_transaction method and pass in the transaction ID from the button event arguments.
+
+```
+    m_interactivityManager->capture_transaction(buttonEventArgs->transaction_id());
+```
