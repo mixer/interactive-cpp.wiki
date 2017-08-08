@@ -1,0 +1,2 @@
+### Exception in PPL Tasks after clicking the Go Interactive button in the samples    
+If you see and exception in PPL Task code after clicking the Go Interactive button that is likely because you have an invalid Project Version ID. You can change the Project Version ID in InteractivitySample.cpp on line 37. You can get your Project Version ID in Interactive Studio, on the Code tab.
