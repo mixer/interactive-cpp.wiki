@@ -1,3 +1,6 @@
+### Clone this repo   
+1. To get the SDK and sample, clone this repo.
+
 ### Creating a new project in Interactive Studio
 1. Open the **Mixer** menu and select **Interactive Studio**.
 2. Create a new project and name it "HelloWorld". Then click **Save**.
