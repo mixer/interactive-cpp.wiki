@@ -1,0 +1,11 @@
+This page is meant to provide useful information to those working with Mixer and Xbox Live.
+
+### Using Xbox Test accounts with Mixer
+To test with accounts from your sandbox, you can add this query parameter: “sandbox=<your sandbox here>” to the URL. For instance: https://mixer.com/?sandbox=xdks.1
+
+This will allow you to log into Mixer with your Xbox Live test accounts.
+
+To log in:
+1. Click the Login button in the upper, right.
+2. In the dialog, click the **Log in with your Microsoft account** button.
+3. This will show a second dialog where you can enter your credentials for your Xbox Live test account.
