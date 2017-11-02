@@ -12,3 +12,6 @@ To log in:
 
 ### Broadcasting from your DevKit
 Note that you don't need to broadcast to test interactive. But if you do, you need to send your sandbox to mixerdevinfo@microsoft.com to be put on an allow list to enable broadcasting from a sandbox.
+
+### Certification    
+There are no certification requirements for Mixer. Mixer functionality will not be tested during certification.
