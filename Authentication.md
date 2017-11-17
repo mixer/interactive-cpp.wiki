@@ -1,4 +1,4 @@
-Authentication to Mixer is different depending on where your game is running. The table below will help you understand how authentication works on each platform.
+Authentication to Mixer is different depending on where your game is running.
 
 The C++ SDK takes an authentication token as a parameter to the Initialize method. You are free to supply either of these tokens:
 * An Xbox Live token
