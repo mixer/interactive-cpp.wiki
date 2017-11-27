@@ -270,3 +270,6 @@ If you are shipping your game on Xbox One and want to test your Mixer integratio
 * The mixer channel names of the accounts you will be broadcasting from
 
 Once you have access, you can read more about the feature [here](https://watchbeam.zendesk.com/hc/en-us/articles/115005120666).
+
+### Mixer and Xbox One
+If you are shipping a game for Xbox One and doing Mixer, we strongly encourage you to read the [Mixer and Xbox Live](https://github.com/mixer/interactive-cpp/wiki/Mixer-and-Xbox-Live) article. It covers common questions developers run into when trying to develop Mixer integration for an Xbox One game.
