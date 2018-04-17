@@ -1,6 +1,6 @@
-Authentication to Mixer is different depending on where your game is running.
+Authorization to Mixer is different depending on where your game is running.
 
-The C++ SDK takes an authentication token as a parameter to the `interactive_open_session` function. You are free to supply either of these tokens:
+The C++ SDK takes an authorization token as a parameter to the `interactive_open_session` function. You are free to supply either of these tokens:
 * An Xbox Live token
 * A Mixer OAuth token in the bearer header format, e.g. `"Bearer <token>"`
 
