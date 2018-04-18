@@ -1,0 +1,1 @@
+Moving all participants to a new group is slow.
