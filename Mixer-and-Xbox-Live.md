@@ -15,7 +15,9 @@ To log in:
 If you encounter this error message "There was an error logging you in: Content isolation not authorized." make sure you are not logged into Mixer in another tab or browser with a non-sandbox account. The easiest way to get around this is to open an in-private browser session.
 
 ### Broadcasting from your DevKit
-Note that you don't need to broadcast to test interactive. If you're broadcasting from your DevKit you'll be automatically placed in Test Stream mode.
+Note that you don't need to broadcast to test interactive. Interactive controls and video are two independent features. But you can broadcast if you want.
+
+If you're broadcasting from your DevKit you'll be automatically placed in Test Stream mode. You want to make sure that your game has a Title ID and Service Configuration ID. If it doesn't, broadcasting won't work.
 
 ### Certification    
 There are no certification requirements for Mixer. Mixer functionality will not be tested during certification.
