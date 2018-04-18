@@ -2,12 +2,5 @@ If you assign spark costs to buttons, you need to include the following code to 
 
 ```
     // Use this for initialization
-    void Start () {
-        MixerInteractive.OnInteractiveButtonEvent += OnInteractiveButtonEvent;
-    }
 
-    public void OnInteractiveButtonEvent(object sender, InteractiveButtonEventArgs e)
-    {
-        e.CaptureTransaction();
-    }
 ```
