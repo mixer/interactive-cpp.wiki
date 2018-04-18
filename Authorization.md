@@ -4,7 +4,7 @@ The C++ SDK takes an authorization token as a parameter to the `interactive_open
 * An Xbox Live token
 * A Mixer OAuth token in the bearer header format, e.g. `"Bearer <token>"`
 
-If you want to obtain a Mixer OAuth token you can do so using the provided authorization helper functions. At a high level the order of operations to do this are as follows.
+If you want to obtain a Mixer [OAuth](https://oauth.net/2/) token you can do so using the provided authorization helper functions. At a high level the order of operations to do this are as follows.
 1. Using your Client ID (obtained [here](https://mixer.com/lab/oauth)), request a `shortCode` from Mixer using the `interactive_auth_get_short_code` function.
 2. If you are on a platform where you can open a web browser or your engine has an embedded browser you can open `https://www.mixer.com/go?code=<shortCode>` which will allow them to either deny or approve the request. Meanwhile your code can wait on this response using the `interactive_auth_wait_short_code` function.
 3. If the function succeeds, the populated buffer is now a json blob that can be used to refresh access when necessary. Consider this blob a user secret and if you are going to store it please encrypt it whether you are storing it locally or remotely.
