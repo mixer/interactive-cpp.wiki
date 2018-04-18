@@ -16,14 +16,6 @@ This article explains how to use the plugin to create an interactive game projec
 * Drop the button on the grid.
 * Click **Save**.
 
-## Running the Sample
-
-Open the [InteractiveSample](https://github.com/mixer/interactive-cpp/tree/master/samples/InteractiveSample) solution.
-
-Update your `CLIENT_ID` and `INTERACTIVE_ID` in [InteractiveSample.cpp](https://github.com/mixer/interactive-cpp/blob/master/samples/InteractiveSample/InteractiveSample.cpp).  You can obtain your `CLIENT_ID` [here](https://mixer.com/lab/oauth) and your `INTERACTIVE_ID` on the CODE tab of your interactive project [here](http://mixer.com/lab).
-
-Run the project. It will launch a command window that will give you provide output of the input provided from your channel.
-
 ## Adding the SDK to Your Project
 
 Clone the `interactive-cpp` repository.
@@ -32,4 +24,16 @@ Clone the `interactive-cpp` repository.
 $ git clone https://github.com/mixer/interactive-cpp.git interactive-cpp
 ```
 
+### Running the Sample
+
+Open the [InteractiveSample](https://github.com/mixer/interactive-cpp/tree/master/samples/InteractiveSample) solution.
+
+Update your `CLIENT_ID` and `INTERACTIVE_ID` in [InteractiveSample.cpp](https://github.com/mixer/interactive-cpp/blob/master/samples/InteractiveSample/InteractiveSample.cpp).  You can obtain your `CLIENT_ID` [here](https://mixer.com/lab/oauth) and your `INTERACTIVE_ID` on the CODE tab of your interactive project [here](http://mixer.com/lab).
+
+Run the project. It will launch a command window that will give you provide output of the input provided from your channel.
+
+### Adding to Your Game
+
 Copy the `source` directory into your C++ game project (you will likely want to rename it). Add `interactivity.cpp` to your compilation list and include `interactivity.h` to get started.
+
+
