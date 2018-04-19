@@ -1,8 +1,8 @@
 Authorization to Mixer is different depending on where your game is running.
 
 The C++ SDK takes an authorization token as a parameter to the `interactive_open_session` function. You are free to supply either of these tokens:
-* A [Mixer OAuth](https://github.com/mixer/interactive-cpp/wiki/Authorization#mixer-oauth) token in the bearer header format, e.g. `"Bearer <token>"`
-* An Xbox Live token
+* A [Mixer OAuth token](https://github.com/mixer/interactive-cpp/wiki/Authorization#mixer-oauth) in the bearer header format, e.g. `"Bearer <token>"`
+* An [Xbox Live token](https://github.com/mixer/interactive-cpp/wiki/Authorization#xbox-live-token-authorization)
 
 ## Mixer OAuth
 If you want to obtain a Mixer [OAuth](https://oauth.net/2/) token you can do so using the provided authorization helper functions. At a high level the order of operations to do this are as follows.
