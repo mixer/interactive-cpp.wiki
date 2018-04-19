@@ -58,15 +58,9 @@ links the SDK to your Interactive Studio project.
 
 ## Next Steps
 
-### Connecting to interactive
-### Button input
-### Joystick input
-### Disabling buttons, setting cooldowns and progress
-### Scenes
-### Groups
-### Sparks
+Follow the [Connecting to Interactive](https://github.com/mixer/interactive-cpp/wiki/Connecting-to-Interactive) guide.
 
-## Additional common next steps
+## Additional final steps
 If you are shipping an Xbox One game, we encourage you to take the following steps.
 
 ### Share Codes
