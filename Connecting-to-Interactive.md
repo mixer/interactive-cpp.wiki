@@ -23,7 +23,7 @@ err = interactive_register_input_handler(session, handle_interactive_input);
 if (err) return err;
 ```
 ## Handling input
-A handler callback signature for the `on_input` callback might look something like this:
+A handler callback function for the `on_input` callback might look something like this:
 ```cpp
 void handle_interactive_input(void* context, interactive_session session, const interactive_input* input)
 {
@@ -36,7 +36,7 @@ The first parameter, `context` is a pass-through parameter that your code may se
 There are currently 4 input types.
 * `input_type_key` - When a keyboard shortcut key is used to send a button action.
 * `input_type_click` - When a mouse or other pointer (perhaps touch input) is used to send a button action.
-* `input_type_move` - When a mouse or other pointer moves within a control.
+* `input_type_move` - When a mouse or other pointer moves within a control such as a joystick.
 * `input_type_custom` - Any other type of input.
 
 ### Handling button press
