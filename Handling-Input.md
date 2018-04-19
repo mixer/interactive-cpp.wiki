@@ -17,15 +17,11 @@ There are currently 4 input types.
 ### Handling joystick input
 You might handle joystick input like this:
 ```cpp
-if ((input_type_key == input->type || input_type_click == input->type) && interactive_button_action_down == input->buttonData.action)
+if (input_type_move == input->type)
 {
-	// Capture the transaction on button down to deduct the viewer's sparks before executing any game functionality.
-	controlsByTransaction[input->transactionId] = input->control.id;
-	std::cout << participantName << " clicked '" << input->control.id << "'. Deducting sparks..." << std::endl;
-	err = interactive_capture_transaction(session, input->transactionId);
-	if (err)
-	{
-		std::cerr << "Failed to capture interactive transaction." << std::endl;
-	}
+	// Show which user moved the joystick.
+	float x = input->coordinateData.x;
+	float y = input->coordinateData.y;
+	std::cout << participantName << " moved joystick to x: " + std::to_string(x) << " y: " << std::to_string(y) << std::endl;
 }
 ```
