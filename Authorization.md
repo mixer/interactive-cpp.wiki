@@ -53,7 +53,7 @@ err = interactive_auth_parse_refresh_token(refreshTokenBuffer, authBuffer, &auth
 if (err) return err;
 ```
 
-## Xbox XToken Authorization
+## Xbox Live Token Authorization
 On Xbox, you have platform support for accessing the signed in User's access token. You should pass the XToken string obtained from the System user as the authorization parameter to `interactive_open_session`.
 ```cpp
 std::wstring_convert<std::codecvt_utf8_utf16<wchar_t>> converter;
