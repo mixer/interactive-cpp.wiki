@@ -36,4 +36,7 @@ Run the project. It will launch a command window that will give you provide outp
 
 Copy the `source` directory into your C++ game project (you will likely want to rename it). Add `interactivity.cpp` to your compilation list and include `interactivity.h` to get started.
 
+## Connecting to interactive
+
+See the [Connecting to Interactive](https://github.com/mixer/interactive-cpp/wiki/Connecting-to-Interactive) page for details on how you can use the C++ API to create an interactive session.
 
