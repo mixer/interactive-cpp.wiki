@@ -16,6 +16,9 @@ interactive_session session;
 int error = interactive_open_session(authorization.c_str(), INTERACTIVE_ID, SHARE_CODE, true, &session);
 if (error) return error;
 ```
+## Managing interactive "ready" state
+The interactive session can be in one of two states, either "ready" or "not ready". In the "ready" state, participants will see controls and be able to interact with the scene that is set for their group. More on [scenes and groups here](https://dev.mixer.com/reference/interactive/#interactive-experience-structure). In the "not ready" state, participants will be shown a "waiting for the game to be ready" notification indicating that the game is not in a state where it is accepting input. Consider changing the interactive state to "not ready" during cutscenes or other game states where input from viewers would not make sense. Calling `interactive_open_session` and passing `true` for the ready state parameter implies that the interactive session should go ready immediately upon connecting. However you can set this to false and/or manually change the "ready" state using the `interactive_set_ready` function.
+
 ## Register callbacks that you want to handle
 You will almost certainly want to handle `on_input` and perhaps some other callbacks such as `on_error` or `on_state_changed`.
 ```cpp
