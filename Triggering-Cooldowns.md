@@ -9,3 +9,6 @@ if (MIXER_OK == err && cooldown > 0)
 }
 ```
 The code above assumes that you have added a metadata property to the button with the key "cooldown" and a number value that represents the number of seconds the button should cooldown after being pressed.
+## Common mistakes
+### Receiving input for a button that has already been cooled down.
+Due to the fact that the game client initiates cooldowns on buttons, there may be button presses that come in before the cooldown can be triggered and enforced by the interactive session. Therefore it is good practice to hold some internal game state about which buttons are on cooldown so you can efficiently ignore buttons presses that are not valid.
