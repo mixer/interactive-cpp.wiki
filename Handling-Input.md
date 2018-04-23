@@ -88,3 +88,5 @@ if (input_type_custom == input->type && (0 == strcmp(input->control.id, "TextInp
 	std::cout << participantName << " input '" << textInput << "'." << std::endl;
 }
 ```
+## Cooling down controls
+See the [Triggering Cooldown](https://github.com/mixer/interactive-cpp/wiki/Triggering-Cooldowns) section for details on how to put controls on cooldown for a period of time.
