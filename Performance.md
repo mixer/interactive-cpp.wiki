@@ -7,12 +7,10 @@ You can use the setBandwidthThrottle message using the MixerInteractive.SendMess
 
 A good set of messages to throttle are participantJoin, participantLeave and giveInput.
 
-In the Xbox Sample, the Sample::SendMessage function demonstrates how to throttle these messages. 
-
 For more information, refer to the [protocol spec](https://dev.mixer.com/reference/interactive/protocol/protocol.pdf)
 
 ### Throttle button input
-You can throttle button input disabling the button, setting a cooldown or assigning a spark cost to the button. Each of these techniques will limit the amount of input from the audience. You can see examples of each of these features in the Xbox sample.
+You can throttle button input disabling the button, setting a cooldown or assigning a spark cost to the button. Each of these techniques will limit the amount of input from the audience.
 
 ### Throttle joystick input
 In Interactive Studio, you can change the sampling rate of the joystick. This will limit the rate of joystick messages sent to the client.
