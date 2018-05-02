@@ -22,7 +22,7 @@ The interactive session can be in one of two states, either "ready" or "not read
 ## Register callbacks that you want to handle
 You will almost certainly want to handle `on_input` and perhaps some other callbacks such as `on_error` or `on_state_changed`.
 ```cpp
-err = interactive_register_input_handler(session, handle_interactive_input);
+err = interactive_set_input_handler(session, handle_interactive_input);
 if (err) return err;
 ```
 See [Handling Input](https://github.com/mixer/interactive-cpp/wiki/Handling-Input) for more details about how you might handle input from the interactive service.
