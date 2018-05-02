@@ -32,7 +32,7 @@ For button input that has a spark cost, you must first "capture" the transaction
 If you intend to charge sparks for buttons you should register a transaction handler.
 ```cpp
 // Register a callback for completed transactions.
-err = interactive_register_transaction_complete_handler(session, handle_transaction_complete);
+err = interactive_set_transaction_complete_handler(session, handle_transaction_complete);
 ```
 
 Then you can capture transactions in your input handler.
