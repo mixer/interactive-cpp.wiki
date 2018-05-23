@@ -41,17 +41,17 @@
 ![](https://github.com/mixer/interactive-unity-plugin/raw/master/documentation/media/images/unreal-studio-new-oauth-2.PNG)
 
 6. Copy the **OAuth Client ID** of the newly created client.
-7. Go to the root of this repro under \Samples\Xbox and open Interactivity.sln. The sample supports Visual Studio 2015 and 2017.
-8. Go back to the sample project and in the Interactivity project, open the file InteractivitySample.cpp.
-9. On line 36, change s_interactiveVersion to your **Project Version ID** from step #2. The Project Version is what
+7. Go to the root of this repro under \Samples\InteractiveXboxSample and open InteractiveXboxSample.sln.
+8. Open the file Game.cpp.
+9. On line 367, change INTERACTIVE_ID to your **Project Version ID** from step #2. The Project Version is what
 links the SDK to your Interactive Studio project.
 
 ```
-    #define CLIENT_ID		"<your client id>"
+    #define INTERACTIVE_ID "<your client id>"
 ```
 
 ### Running the Sample
-1. In Visual Studio, right click on the project called Interactivity.
+1. In Visual Studio, right click on the project.
 2. In the project properties, under Configuration Properties > Xbox One, ensure your console IP address is specified in the Remote IP Address field.
 4. Make sure you are in the XDKS.1 sandbox and have a user signed in.
 5. Press F5 to run the sample.
