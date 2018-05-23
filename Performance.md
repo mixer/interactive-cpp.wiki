@@ -3,7 +3,7 @@ What if your game is being broadcast to 1000+ viewers? Will it handle the load? 
 As with any performance problem, make sure it is a problem before investing in fixing it. The expensive parts will be JSON parsing by the SDK so the more messages, the more CPU used. For AAA console games that are using 100% of the CPU, performance at scale may be an issue.
 
 ### Throttle messages
-You can use the setBandwidthThrottle message using the MixerInteractive.SendMessage API. This message will allow you to specify which messages to throttle. You can use the special value of '0' which will tell the service to stop all messages of that type.
+You can use the setBandwidthThrottle message using the interactive_send_method API. This message will allow you to specify which messages to throttle. You can use the special value of '0' which will tell the service to stop all messages of that type.
 
 A good set of messages to throttle are participantJoin, participantLeave and giveInput.
 
