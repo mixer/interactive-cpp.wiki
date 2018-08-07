@@ -30,9 +30,6 @@ See [Handling Input](https://github.com/mixer/interactive-cpp/wiki/Handling-Inpu
 err = interactive_connect(session, authorization.c_str(), INTERACTIVE_ID, SHARE_CODE, true);
 if(err) return err;
 ```
-## Managing interactive "ready" state
-The interactive session can be in one of two states, either "ready" or "not ready". In the "ready" state, participants will see controls and be able to interact with the scene that is set for their group. More on [scenes and groups here](https://dev.mixer.com/reference/interactive/#interactive-experience-structure). In the "not ready" state, participants will be shown a "waiting for the game to be ready" notification indicating that the game is not in a state where it is accepting input. Consider changing the interactive state to "not ready" during cutscenes or other game states where input from viewers would not make sense. Calling `interactive_open_session` and passing `true` for the ready state parameter implies that the interactive session should go ready immediately upon connecting. However you can set this to false and/or manually change the "ready" state using the `interactive_set_ready` function.
-
 ## Pump interactive
 Continuously call `interactive_run` to update state and handle messages from the interactive service. 
 ```cpp
@@ -47,3 +44,19 @@ for (;;)
 }
 ```
 `interactive_run` takes an `interactive_session` and an `int` as a parameter. The `int` is the maximum number of interactive messages the call should process. This "pumping" design is meant to allow all registered callback handlers to be executed on the thread that calls interactive_run so that you may safely update UI or interact with the rest of your game without worrying about synchronization. Generally we recommend calling interactive_run at least once per frame in order to have input be responsive however you may want to process more than one message per frame if your game design expects to handle lots of input from interactive.
+
+## Connection state
+After connecting to the session, connection state progress is reported via the `on_state_changed` handler. The states progress as follows:
+```cpp
+enum interactive_state
+{
+    interactive_disconnected,
+    interactive_connecting,
+    interactive_connected,
+    interactive_ready
+};
+```
+
+Once `interactive_connect` returns, the interactive session will progress to `interactive_connecting` as it attempts to establish a websocket connection to the Mixer interactive servers. Once the socket is connected and all internal bootstrapping has completed, the next call to `interactive_run` will progress the session state to `interactive_connected`. During this time participants will be shown a "waiting for the game to be ready" notification indicating that the game is not in a state where it is accepting input. If the `interactive_connect` setReady flag was set or `interactive_set_ready` is called with `true`, the state will progress to `interactive_ready` which means all channel participants see controls and be able to interact with the scene that is set for their group, more on [scenes and groups here](https://dev.mixer.com/reference/interactive/#interactive-experience-structure).
+
+If the websocket connection is lost for any reason, the state is reset to `interactive_connecting` as the websocket automatically attempts to repair itself. If this happens, **all session state is reset**. It's recommended that any session state bootstrapping that your application code does (participant group management or throttling for example) should be re-executed whenever the session state moves from `interactive_connecting` to `interactive_connected`, this way your application will gracefully handle reconnections.
