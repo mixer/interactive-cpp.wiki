@@ -25,7 +25,8 @@ See [Handling Input](https://github.com/mixer/interactive-cpp/wiki/Handling-Inpu
 
 ## Connect to Mixer interactive
 ```cpp
-// Connect to the user's interactive channel, using the interactive project specified by the version ID.
+// Connect to the user's interactive channel, using the interactive project specified by
+// the version ID.
 err = interactive_connect(session, authorization.c_str(), INTERACTIVE_ID, SHARE_CODE, true);
 if(err) return err;
 ```
@@ -38,7 +39,8 @@ Continuously call `interactive_run` to update state and handle messages from the
 // Simulate game update loop. All previously registered session callbacks will be called from this thread.
 for (;;)
 {
-	// This call processes any waiting messages from the interactive service. If there are no messages this returns immediately.
+	// This call processes any waiting messages from the interactive service.
+        // If there are no messages this returns immediately.
 	err = interactive_run(session, 1);
 	if (err) break;
 	std::this_thread::sleep_for(std::chrono::milliseconds(16));
