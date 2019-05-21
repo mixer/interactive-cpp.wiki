@@ -1,3 +1,20 @@
+# Debugging the SDK
+
+The SDK has runtime debugging using [`interactive_config_debug`](https://github.com/mixer/interactive-cpp/blob/78253549bca2519e6b9fd0695577d3feed80df4c/source/interactivity.h#L640)
+
+You can filter the level of debug information sent to your callback by passing in one of the following values:  
+```cpp
+enum interactive_debug_level
+{
+	interactive_debug_none = 0,
+	interactive_debug_error,
+	interactive_debug_warning,
+	interactive_debug_info,
+	interactive_debug_trace
+};
+```
+
+If you are having trouble with the SDK this is a great place to start, `interactive_debug_trace` will allow you to see all messages to and from the interactive server. Including a trace as part of an inquiry to the interactive dev team is also greatly appreciated so we can solve your issue quickly.
 ### Can't Broadcast from Xbox One
 If you cannot broadcast from Xbox One, make sure:
 * You are signed in.
